@@ -1,4 +1,5 @@
 Emoji and other symbol characters are part of a standard called Unicode. There are many different formats for storing characters as data in computers - these are called character encoding formats.
+
 Eclipse uses the UTF-8 character encoding format. However, on Windows devices, the Java Virtual Machine uses the Windows-1252 encoding format by default, which does not support Unicode characters. This means you can write emojis in your code fine, but when printed to the output window they won't show up correctly. To fix this, you'll need to configure the JVM to use UTF-8.
 
 With Eclipse open, go to `Run > Run Configurations...`
