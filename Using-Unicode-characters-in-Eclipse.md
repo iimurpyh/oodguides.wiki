@@ -22,3 +22,5 @@ Then go to the Common tab. Confirm that Encoding is set to UTF-8. If it is not, 
 ![](https://github.com/iimurpyh/oodguides/blob/main/charencode-guide-3.PNG)
 
 **Hit Apply to save your changes** and then close this window. You should now be able to use Unicode characters in Eclipse's console output.
+
+You will have to repeat this process for each Java application you make in Eclipse.
